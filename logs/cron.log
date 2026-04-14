@@ -1,0 +1,111 @@
+Traceback (most recent call last):
+  File "/root/etl-project/scripts/etl.py", line 11, in <module>
+    logging.basicConfig(
+  File "/usr/lib/python3.8/logging/__init__.py", line 1988, in basicConfig
+    h = FileHandler(filename, mode)
+  File "/usr/lib/python3.8/logging/__init__.py", line 1147, in __init__
+    StreamHandler.__init__(self, self._open())
+  File "/usr/lib/python3.8/logging/__init__.py", line 1176, in _open
+    return open(self.baseFilename, self.mode, encoding=self.encoding)
+FileNotFoundError: [Errno 2] No such file or directory: '/logs/etl.log'
+Traceback (most recent call last):
+  File "/root/etl-project/scripts/etl.py", line 11, in <module>
+    logging.basicConfig(
+  File "/usr/lib/python3.8/logging/__init__.py", line 1988, in basicConfig
+    h = FileHandler(filename, mode)
+  File "/usr/lib/python3.8/logging/__init__.py", line 1147, in __init__
+    StreamHandler.__init__(self, self._open())
+  File "/usr/lib/python3.8/logging/__init__.py", line 1176, in _open
+    return open(self.baseFilename, self.mode, encoding=self.encoding)
+FileNotFoundError: [Errno 2] No such file or directory: '/logs/etl.log'
+Traceback (most recent call last):
+  File "/root/etl-project/scripts/etl.py", line 11, in <module>
+    logging.basicConfig(
+  File "/usr/lib/python3.8/logging/__init__.py", line 1988, in basicConfig
+    h = FileHandler(filename, mode)
+  File "/usr/lib/python3.8/logging/__init__.py", line 1147, in __init__
+    StreamHandler.__init__(self, self._open())
+  File "/usr/lib/python3.8/logging/__init__.py", line 1176, in _open
+    return open(self.baseFilename, self.mode, encoding=self.encoding)
+FileNotFoundError: [Errno 2] No such file or directory: '/logs/etl.log'
+Traceback (most recent call last):
+  File "/root/etl-project/scripts/etl.py", line 11, in <module>
+    logging.basicConfig(
+  File "/usr/lib/python3.8/logging/__init__.py", line 1988, in basicConfig
+    h = FileHandler(filename, mode)
+  File "/usr/lib/python3.8/logging/__init__.py", line 1147, in __init__
+    StreamHandler.__init__(self, self._open())
+  File "/usr/lib/python3.8/logging/__init__.py", line 1176, in _open
+    return open(self.baseFilename, self.mode, encoding=self.encoding)
+FileNotFoundError: [Errno 2] No such file or directory: '/logs/etl.log'
+Traceback (most recent call last):
+  File "/root/etl-project/scripts/etl.py", line 11, in <module>
+    logging.basicConfig(
+  File "/usr/lib/python3.8/logging/__init__.py", line 1988, in basicConfig
+    h = FileHandler(filename, mode)
+  File "/usr/lib/python3.8/logging/__init__.py", line 1147, in __init__
+    StreamHandler.__init__(self, self._open())
+  File "/usr/lib/python3.8/logging/__init__.py", line 1176, in _open
+    return open(self.baseFilename, self.mode, encoding=self.encoding)
+FileNotFoundError: [Errno 2] No such file or directory: '/logs/etl.log'
+Traceback (most recent call last):
+  File "/root/etl-project/scripts/etl.py", line 11, in <module>
+    logging.basicConfig(
+  File "/usr/lib/python3.8/logging/__init__.py", line 1988, in basicConfig
+    h = FileHandler(filename, mode)
+  File "/usr/lib/python3.8/logging/__init__.py", line 1147, in __init__
+    StreamHandler.__init__(self, self._open())
+  File "/usr/lib/python3.8/logging/__init__.py", line 1176, in _open
+    return open(self.baseFilename, self.mode, encoding=self.encoding)
+FileNotFoundError: [Errno 2] No such file or directory: '/logs/etl.log'
+Traceback (most recent call last):
+  File "/root/etl-project/scripts/etl.py", line 11, in <module>
+    logging.basicConfig(
+  File "/usr/lib/python3.8/logging/__init__.py", line 1988, in basicConfig
+    h = FileHandler(filename, mode)
+  File "/usr/lib/python3.8/logging/__init__.py", line 1147, in __init__
+    StreamHandler.__init__(self, self._open())
+  File "/usr/lib/python3.8/logging/__init__.py", line 1176, in _open
+    return open(self.baseFilename, self.mode, encoding=self.encoding)
+FileNotFoundError: [Errno 2] No such file or directory: '/logs/etl.log'
+ERROR: [Errno 2] No such file or directory: '../data/sales.csv'
+ERROR: [Errno 2] No such file or directory: '../data/sales.csv'
+ERROR: [Errno 2] No such file or directory: '../data/sales.csv'
+ERROR: [Errno 2] No such file or directory: '../data/sales.csv'
+ERROR: [Errno 2] No such file or directory: '../data/sales.csv'
+ERROR: [Errno 2] No such file or directory: '../data/sales.csv'
+ERROR: [Errno 2] No such file or directory: '../data/sales.csv'
+ERROR: [Errno 2] No such file or directory: '../data/sales.csv'
+Inserted rows: 2
+Inserted rows: 2
+Inserted rows: 2
+Inserted rows: 2
+Inserted rows: 2
+Inserted rows: 2
+Inserted rows: 2
+Inserted rows: 2
+Inserted rows: 2
+Inserted rows: 2
+ERROR: 1062 (23000): Duplicate entry '1' for key 'sales_clean.PRIMARY'
+ERROR: 1062 (23000): Duplicate entry '1' for key 'sales_clean.PRIMARY'
+ERROR: 1062 (23000): Duplicate entry '1' for key 'sales_clean.PRIMARY'
+Inserted rows: 2
+Inserted rows: 2
+Inserted rows: 2
+Inserted rows: 2
+Inserted rows: 2
+Inserted rows: 2
+Inserted rows: 2
+Inserted rows: 2
+Inserted rows: 2
+Inserted rows: 2
+Inserted rows: 2
+Inserted rows: 2
+Inserted rows: 2
+Inserted rows: 2
+Inserted rows: 2
+Inserted rows: 2
+Inserted rows: 2
+Inserted rows: 2
+Inserted rows: 2
+Inserted rows: 2
